@@ -1,0 +1,7 @@
+<form (ngSubmit)="registerApprentice()">
+    <input type="text" [(ngModel)]="newApprentice.nombre" name="registerApprentice" placeholder="Write name">
+    <input type="text" [(ngModel)]="newApprentice.apellido" name="registrationState" placeholder="Write last name">
+    <input type="text" [(ngModel)]="newApprentice.ficha" name="registrationState" placeholder="Write file">
+    <input type="text" [(ngModel)]="newApprentice.correo" name="registrationState" placeholder="Write email">
+    <button type="submit">Send</button>
+</form>
