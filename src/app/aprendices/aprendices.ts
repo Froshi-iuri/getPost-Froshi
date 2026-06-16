@@ -12,16 +12,14 @@ import { ChangeDetectorRef } from '@angular/core';
 })
 export class Aprendices {
   api = "https://pghrprnrnmeayjnqpeil.supabase.co/rest/v1/aprendices"
-  TApprentice: any[] = []
+  constructor (private http:HttpClient, private cdr: ChangeDetectorRef){}
+
   newApprentice={
     nombre:'',
     apellido:'',
     ficha:'',
     correo:''
   }
-  constructor (private http:HttpClient, private cdr: ChangeDetectorRef){}
-
-
   registerApprentice(){
     this.http.post(this.api, this.newApprentice,
       {

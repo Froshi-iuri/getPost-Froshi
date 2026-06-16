@@ -1,1 +1,6 @@
-<p>cursos works!</p>
+<form (ngSubmit)="createCurso()">
+  <input type="text" [(ngModel)]="newCourse.nombre"] name="name" placeholder="Nombre">
+  <input type="number" [(ngModel)]="newCourse.duracion"] name="duracion" placeholder="Duración en horas">
+  <input type="text" [(ngModel)]="newCourse.jornada"] name="jornada" placeholder="Jornada">
+  <button type="submit">Enviar</button>
+</form>

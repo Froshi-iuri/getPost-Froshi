@@ -9,4 +9,28 @@ import { HttpClient } from '@angular/common/http';
   templateUrl: './cursos.html',
   styleUrl: './cursos.css',
 })
-export class Cursos {}
+export class Cursos {
+  api = 'https://pghrprnrnmeayjnqpeil.supabase.co/rest/v1/cursos'
+  newCourse ={
+    nombre: '',
+    duracion: 0,
+    jornada: '',
+  }
+  constructor(private http: HttpClient){}
+
+  createCurso (){
+    this.http.post(this.api, this.newCourse,
+      {
+        headers:{
+          Authorization: 'Bearer sb_publishable_rp8sf9fr5ppwIRoN9_rGKw_-Z2aBM53',
+          apikey: 'sb_publishable_rp8sf9fr5ppwIRoN9_rGKw_-Z2aBM53',
+          'Content-Type': 'application/json'
+        }
+      }
+    ).subscribe({
+      next: (response)=>{
+        alert ("new course was created" + response)
+      }
+    })
+  }
+}
