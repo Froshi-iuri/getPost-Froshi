@@ -1,1 +1,20 @@
-<p>listaprendices works!</p>
+<table>
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Nombre</th>
+      <th>Apellido</th>
+      <th>Ficha</th>
+      <th>Correo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let i of apprentices">
+      <td>{{i.id}}</td>
+      <td>{{i.nombre}}</td>
+      <td>{{i.apellido}}</td>
+      <td>{{i.ficha}}</td>
+      <td>{{i.correo}}</td>
+    </tr>
+  </tbody>
+</table>

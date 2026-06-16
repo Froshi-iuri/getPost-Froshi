@@ -5,8 +5,9 @@ import { HttpClient } from '@angular/common/http';
 
 @Component({
   selector: 'app-matriculas',
+  standalone: true,
   imports: [CommonModule, FormsModule],
   templateUrl: './matriculas.html',
-  styleUrl: './matriculas.css',
+  styleUrls: ['./matriculas.css'],
 })
 export class Matriculas {}
